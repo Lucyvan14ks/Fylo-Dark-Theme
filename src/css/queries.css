@@ -1,0 +1,75 @@
+@media (min-width: 768px) {
+    /* Header: Aumenta o padding para telas maiores */
+    .header {
+        padding: 1.5rem 4rem;
+    }
+
+    /* Intro: Aumenta o padding e a fonte do título */
+    .intro {
+        padding: 6rem 4rem;
+    }
+    .main-title {
+        font-size: 2.5rem;
+    }
+
+    /* Features: Volta para 2 colunas */
+    .features {
+        grid-template-columns: 1fr 1fr;
+        padding: 4rem;
+    }
+
+    /* Productive: Volta para 2 colunas */
+    .productive {
+        grid-template-columns: 1fr 1fr;
+        padding: 4rem;
+    }
+
+    /* Avaliations: Volta para 3 colunas */
+    .avaliations {
+        grid-template-columns: 1fr 1fr 1fr;
+        padding: 4rem;
+    }
+    .avaliations .description {
+        max-width: none; /* Remove a limitação de largura dos cards */
+        margin: 0;
+    }
+
+    /* Access: Retorna o layout de input e botão em linha */
+    .access {
+        padding: 3rem 4rem;
+    }
+    .access-form {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+    }
+    .access input {
+        width: 400px; /* Largura fixa ou porcentagem em desktop */
+        margin-bottom: 0;
+    }
+    .access .buttons {
+        width: auto; /* O botão só precisa da largura do conteúdo */
+    }
+
+    /* Footer: Retorna para o layout em linha com `justify-content: space-around` */
+    .footer {
+        flex-direction: row;
+        height: 300px; /* Altura original pode ser reintroduzida */
+        align-items: center;
+        justify-content: space-around;
+        padding: 4rem;
+
+    }
+ .footer-menu nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 0.5rem;
+    align-items: center;
+}
+    .footer-description {
+        max-width: 600px;
+        padding: 2rem;
+        gap: 3rem;
+    }
+}
